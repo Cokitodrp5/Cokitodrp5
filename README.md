@@ -4,7 +4,7 @@ I'm a **Physicist** (BSc, Universidad Complutense de Madrid) and **MSc Student i
 
 I'm passionate about quantum algorithms, quantum simulation, error mitigation, and running experiments on real quantum hardware. I'm currently looking for an internship or junior role in **quantum computing / R&D**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mario%20Del%20R%C3%ADo%20Perezagua-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mario-del-rio-perezagua-009a193a7/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mario%20Del%20R%C3%ADo%20Perezagua-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mario-del-rio-perezagua/)
 [![Email](https://img.shields.io/badge/Email-mariodrp2004%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariodrp2004@gmail.com)
 
 ---
